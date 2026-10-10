@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Jenkins pulling source from Git.
 Jenkins pulling source from Git.
 Jenkins pulling source from Git.
